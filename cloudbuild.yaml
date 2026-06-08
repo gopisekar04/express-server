@@ -22,3 +22,5 @@ steps:
       '--zone=asia-south1-a',
       '--container-image=asia-south1-docker.pkg.dev/gcp-practice-491215/express-app-repo/express-app:latest'
     ]
+options:
+  logging: CLOUD_LOGGING_ONLY
